@@ -264,4 +264,30 @@ Response:
 ---
 
 
+### Delete User
+```
+Method: DELETE
+
+URL: http://localhost:3001/rs/user/delete/tester1/255
+
+tester1 = user
+255 = clientId
+
+```
+
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+
+```
+
+Response:
+```
+{
+    "success": true
+}
+```
 
