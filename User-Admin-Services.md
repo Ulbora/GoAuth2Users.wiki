@@ -170,7 +170,7 @@ Response:
 ```
 ---
 
-### Get Add Users
+### Get All Users
 ```
 Method: GET
 
