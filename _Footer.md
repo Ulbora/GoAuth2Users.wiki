@@ -1,0 +1,1 @@
+GoAuth2Users is maintained by [Ulbora Labs LLC](http://www.ulboralabs.com/) and others.
