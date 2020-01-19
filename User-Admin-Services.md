@@ -135,3 +135,40 @@ Response:
 ```
 ---
 
+### Get User
+```
+Method: GET
+
+URL: http://localhost:3001/rs/user/get/tester1/255
+
+tester1 = user
+255 = clientId
+
+```
+
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+
+```
+
+Response:
+```
+{
+    "username": "tester1",
+    "enabled": true,
+    "dateEntered": "2020-01-04T00:00:00Z",
+    "emailAddress": "tester1@someDomain.com",
+    "firstName": "tester1",
+    "lastName": "tester1",
+    "roleId": 1,
+    "clientId": 255
+}
+```
+---
+
+
+
