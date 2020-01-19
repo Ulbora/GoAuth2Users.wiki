@@ -1,4 +1,4 @@
-### User to allow Clients to manage users
+### Used to allow Clients to manage their users
 
 
 
