@@ -1,4 +1,4 @@
-User to allow Clients to manage users
+### User to allow Clients to manage users
 
 
 
@@ -6,7 +6,7 @@ User to allow Clients to manage users
 ```
 Method: POST
 
-URL: http://localhost:3001/rs/user/add
+URL: http://localhost:3001/rs/client/user/add
 ```
 
 
@@ -26,9 +26,7 @@ Request Body Example:
    "emailAddress":"tester1@tester1.com",
    "firstName":"tester1",
    "lastName":"tester1",
-   "roleId":1,
-   "clientId":255
-   
+   "roleId":1 
 }
 ```
 Response:
@@ -44,7 +42,7 @@ Response:
 ```
 Method: PUT
 
-URL: http://localhost:3001/rs/user/update
+URL: http://localhost:3001/rs/client/user/update
 ```
 
 
@@ -62,9 +60,7 @@ Request Body Example:
    "emailAddress":"tester11@tester1.com",
    "firstName":"tester11",
    "lastName":"tester11",
-   "roleId":2,
-   "clientId":255
-   
+   "roleId":2
 }
 ```
 Response:
@@ -79,7 +75,7 @@ Response:
 ```
 Method: PUT
 
-URL: http://localhost:3001/rs/user/update
+URL: http://localhost:3001/rs/client/user/update
 ```
 
 
@@ -94,8 +90,7 @@ Request Body Example:
 ```
 {
    "username":"tester1",   
-   "enabled":true,   
-   "clientId":255   
+   "enabled":true 
 }
 ```
 Response:
@@ -110,7 +105,7 @@ Response:
 ```
 Method: PUT
 
-URL: http://localhost:3001/rs/user/update
+URL: http://localhost:3001/rs/client/user/update
 ```
 
 
@@ -125,9 +120,7 @@ Request Body Example:
 ```
 {
    "username":"tester1",
-   "password":"tester2",  
-   "clientId":255   
-}
+   "password":"tester2"  
 ```
 Response:
 ```
@@ -141,10 +134,9 @@ Response:
 ```
 Method: GET
 
-URL: http://localhost:3001/rs/user/get/tester1/255
+URL: http://localhost:3001/rs/client/user/get/tester1
 
 tester1 = user
-255 = clientId
 
 ```
 
@@ -167,64 +159,16 @@ Response:
     "firstName": "tester1",
     "lastName": "tester1",
     "roleId": 1,
-    "clientId": 255
+    "clientId": 10
 }
 ```
 ---
 
-### Get All Users
+### Search Users for Client
 ```
 Method: GET
 
-URL: http://localhost:3001/rs/user/list
-
-```
-
-
-Request headers Example:
-```
-Content-Type = application/json
-Authorization = bearer jwttokenFromGoAuth2
-clientId = 10
-
-```
-
-Response:
-```
-[
-    {
-        "username": "admin",
-        "enabled": true,
-        "firstName": "admin",
-        "lastName": "admin",
-        "clientId": 10
-    },
-    {
-        "username": "tester1",
-        "enabled": true,
-        "firstName": "tester111",
-        "lastName": "tester111",
-        "clientId": 10
-    },
-    {
-        "username": "tester3",
-        "enabled": false,
-        "firstName": "Tester3",
-        "lastName": "Tester3",
-        "clientId": 10
-    }
-]
-```
----
-
-
-### Search Users by Client
-```
-Method: GET
-
-URL: http://localhost:3001/rs/user/search/255
-
-255 = clientId
+URL: http://localhost:3001/rs/client/user/search
 
 ```
 
@@ -245,21 +189,21 @@ Response:
         "enabled": true,
         "firstName": "tester",
         "lastName": "tester",
-        "clientId": 255
+        "clientId": 10
     },
     {
         "username": "tester1",
         "enabled": true,
         "firstName": "tester111",
         "lastName": "tester111",
-        "clientId": 255
+        "clientId": 10
     },
     {
         "username": "tester3",
         "enabled": false,
         "firstName": "Tester3",
         "lastName": "Tester3",
-        "clientId": 255
+        "clientId": 10
     }
 ]
 ```
@@ -270,10 +214,9 @@ Response:
 ```
 Method: DELETE
 
-URL: http://localhost:3001/rs/user/delete/tester1/255
+URL: http://localhost:3001/rs/client/user/delete/tester1
 
 tester1 = user
-255 = clientId
 
 ```
 
