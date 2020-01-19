@@ -3,8 +3,11 @@
 ## Admin User Services
 
 Add User
+
 Method: POST
+
 URL: http://localhost:3001/rs/user/add
+
 Request headers Example:
 ```
 Content-Type = application/json
