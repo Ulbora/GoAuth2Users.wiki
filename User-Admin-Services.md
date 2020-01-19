@@ -216,3 +216,52 @@ Response:
 ---
 
 
+### Search Users by Client
+```
+Method: GET
+
+URL: http://localhost:3001/rs/user/search/255
+
+255 = clientId
+
+```
+
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+
+```
+
+Response:
+```
+[
+    {
+        "username": "tester",
+        "enabled": true,
+        "firstName": "tester",
+        "lastName": "tester",
+        "clientId": 255
+    },
+    {
+        "username": "tester1",
+        "enabled": true,
+        "firstName": "tester111",
+        "lastName": "tester111",
+        "clientId": 255
+    },
+    {
+        "username": "tester3",
+        "enabled": false,
+        "firstName": "Tester3",
+        "lastName": "Tester3",
+        "clientId": 255
+    }
+]
+```
+---
+
+
+
