@@ -6,4 +6,4 @@ There is a default username and password already in the database. The credential
 * username: admin
 * password: admin
 
-Notice: change the admin password after installing the database.
+**Notice**: change the admin password after installing the database.
