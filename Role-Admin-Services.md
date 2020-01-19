@@ -45,7 +45,6 @@ URL: http://localhost:3001/rs/role/get/2
 
 Request headers Example:
 ```
-Content-Type = application/json
 Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 
@@ -72,7 +71,6 @@ URL: http://localhost:3001/rs/role/list
 
 Request headers Example:
 ```
-Content-Type = application/json
 Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 
@@ -107,7 +105,6 @@ URL: http://localhost:3001/rs/role/delete/5
 
 Request headers Example:
 ```
-Content-Type = application/json
 Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 
