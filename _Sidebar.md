@@ -5,3 +5,4 @@
 ### [REST Endpoints](https://github.com/Ulbora/GoAuth2Users/wiki/REST-Endpoints)
 * #### [User Admin Services](https://github.com/Ulbora/GoAuth2Users/wiki/User-Admin-Services)
 * #### [Client User Services](https://github.com/Ulbora/GoAuth2Users/wiki/Client-User-Services)
+* #### [Client Role Services](https://github.com/Ulbora/GoAuth2Users/wiki/Role-Admin-Services)
