@@ -170,5 +170,49 @@ Response:
 ```
 ---
 
+### Get Add Users
+```
+Method: GET
+
+URL: http://localhost:3001/rs/user/list
+
+```
+
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+
+```
+
+Response:
+```
+[
+    {
+        "username": "admin",
+        "enabled": true,
+        "firstName": "admin",
+        "lastName": "admin",
+        "clientId": 10
+    },
+    {
+        "username": "tester1",
+        "enabled": true,
+        "firstName": "tester111",
+        "lastName": "tester111",
+        "clientId": 10
+    },
+    {
+        "username": "tester3",
+        "enabled": false,
+        "firstName": "Tester3",
+        "lastName": "Tester3",
+        "clientId": 10
+    }
+]
+```
+---
 
 
