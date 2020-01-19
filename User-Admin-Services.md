@@ -149,7 +149,6 @@ tester1 = user
 
 Request headers Example:
 ```
-Content-Type = application/json
 Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 
@@ -181,7 +180,6 @@ URL: http://localhost:3001/rs/user/list
 
 Request headers Example:
 ```
-Content-Type = application/json
 Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 
@@ -229,7 +227,6 @@ URL: http://localhost:3001/rs/user/search/255
 
 Request headers Example:
 ```
-Content-Type = application/json
 Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 
@@ -278,7 +275,6 @@ tester1 = user
 
 Request headers Example:
 ```
-Content-Type = application/json
 Authorization = bearer jwttokenFromGoAuth2
 clientId = 10
 
