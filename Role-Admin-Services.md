@@ -92,3 +92,31 @@ Response:
 ]
 ```
 ---
+
+
+### Delete Role
+```
+Method: DELETE
+
+URL: http://localhost:3001/rs/role/delete/5
+
+5 = role
+
+```
+
+
+Request headers Example:
+```
+Content-Type = application/json
+Authorization = bearer jwttokenFromGoAuth2
+clientId = 10
+
+```
+
+Response:
+```
+{
+    "success": true
+}
+```
+
