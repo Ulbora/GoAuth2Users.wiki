@@ -6,6 +6,15 @@ The default database for GoAuth2 is MySql.
 1. Download the go_auth2_users.sql file [here](https://github.com/Ulbora/GoAuth2Users/tree/master/scripts)
 2. Run the go_auth2_users.sql file on a MySql Server
 ---
+### Docker Installation
+If you would like to install on Docker:
+
+```
+docker pull ulboralabs/goauth2-users
+```
+
+## OR
+
 ### Compile GoAuth2Users
 1. Run build.sh if you are on a Linux [compile on other systems](https://github.com/Ulbora/GoAuth2Users/wiki/Cross-Compile-GoAuth2Users)
 2. Copy the following to where you want to run GoAuth2Users
@@ -28,3 +37,7 @@ The default database for GoAuth2 is MySql.
 
 ### Run GoAuth2Users
 1. Run ./main to start GoAuth2Users on your platform   
+
+### Docker Installation
+1. ./main runs automatically on Docker
+
